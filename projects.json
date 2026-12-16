@@ -211,6 +211,7 @@
   },
   {
     "repo": "gunman-contracts-stand-alone-es",
+    "nexus": "https://www.nexusmods.com/gunmancontractsstandalone/mods/69",
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2421750/ec505c7ceaac442bcfdb8566a269a2a62d1ccf38/capsule_616x353.jpg?t=1789059640",
     "coverSource": "https://store.steampowered.com/app/2421750/",
     "group": "translations",
