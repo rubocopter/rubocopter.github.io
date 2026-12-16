@@ -351,40 +351,40 @@
     "series": "science-adventure",
     "seriesOrder": 1,
     "title": "CHAOS;HEAD NOAH",
-    "version": "v1.1.0",
+    "version": "v1.2.0",
     "image": "assets/banner/noah-castellano.png",
     "tech": "Steam · CoZ 1.1.3",
     "es": "Traducción narrativa al castellano y recursos gráficos de interfaz, compatible con el parche de Committee of Zero 1.1.3.",
     "en": "Spanish narrative localization and interface graphics, compatible with Committee of Zero patch 1.1.3.",
     "detail": {
-      "asset": "CHAOS-HEAD-NOAH-ES-Setup.exe",
+      "asset": "CHAOS-HEAD-NOAH-ES-v1.2.0-CLI.exe",
       "es": {
         "features": [
-          "Traducción narrativa completa al castellano con revisión editorial.",
-          "Nueve recursos gráficos de interfaz localizados en v1.1.0.",
-          "Instalador que detecta Steam y permite actualizar desde v1.0.0."
+          "Traducción narrativa al castellano con revisión editorial.",
+          "Gráficos localizados de portada, menú, aviso de inicio y otros elementos de interfaz.",
+          "Instalador de línea de comandos con verificación de archivos, respaldo y restauración."
         ],
-        "requirements": "CHAOS;HEAD NOAH para Steam, Windows x64 y Committee of Zero Overhaul Patch 1.1.3 instalado previamente.",
+        "requirements": "CHAOS;HEAD NOAH para Steam en Windows x64 y una instalación limpia de Committee of Zero Overhaul Patch 1.1.3.",
         "steps": [
-          "Instala el parche 1.1.3 de Committee of Zero.",
-          "Descarga y abre CHAOS-HEAD-NOAH-ES-Setup.exe. Comprueba que detecta el juego y CoZ.",
-          "Pulsa Instalar y espera a que finalice la verificación antes de abrir el juego."
+          "Cierra el juego. Si tienes instalada la traducción v1.1.0, restáurala primero con su copia de seguridad.",
+          "Descarga el instalador CLI de la versión v1.2.0 y comprueba su SHA-256 con el archivo SHA256SUMS.txt de la release.",
+          "Sigue los comandos de las notas de la versión en PowerShell. Indica como destino la carpeta languagebarrier y crea un respaldo nuevo fuera de ella."
         ],
-        "note": "La actualización puede tardar por la reconstrucción y verificación de un archivo de recursos de unos 2,26 GB."
+        "note": "La instalación y la restauración se verificaron en una copia aislada de CoZ. Esta versión no se ha probado dentro del juego durante la revisión. Para la v1.2.0, usa la descarga de GitHub."
       },
       "en": {
         "features": [
-          "Complete Spanish narrative localization with editorial review.",
-          "Nine localized interface graphics in v1.1.0.",
-          "Installer with Steam detection and upgrades from v1.0.0."
+          "Spanish narrative localization with editorial review.",
+          "Localized title, main menu, startup notice, and other interface graphics.",
+          "Command-line installer with file verification, backup, and restoration."
         ],
-        "requirements": "CHAOS;HEAD NOAH for Steam, Windows x64 and Committee of Zero Overhaul Patch 1.1.3 already installed.",
+        "requirements": "CHAOS;HEAD NOAH for Steam on Windows x64 and a clean installation of Committee of Zero Overhaul Patch 1.1.3.",
         "steps": [
-          "Install Committee of Zero patch 1.1.3.",
-          "Download and run CHAOS-HEAD-NOAH-ES-Setup.exe. Confirm that the game and CoZ are detected.",
-          "Choose Instalar (Install) and wait for verification before launching the game."
+          "Close the game. If the v1.1.0 Spanish patch is installed, restore it from its backup first.",
+          "Download the v1.2.0 CLI installer and verify its SHA-256 using the release's SHA256SUMS.txt file.",
+          "Follow the PowerShell commands in the release notes. Target the languagebarrier folder and create a new backup outside that folder."
         ],
-        "note": "The update may take longer because it reconstructs and verifies a resource file of approximately 2.26 GB."
+        "note": "Installation and restoration were verified on an isolated CoZ copy. This version was not tested in-game during the review. Use the GitHub download for v1.2.0."
       }
     },
     "nexus": "https://www.nexusmods.com/chaosheadnoah/mods/1",
@@ -582,12 +582,12 @@
     "series": "science-adventure",
     "seriesOrder": 4,
     "title": "CHAOS;CHILD",
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "tech": "Steam · CoZ 2.2.0",
     "es": "Traducción al castellano para Steam que incluye el guion, elementos de la interfaz, gráficos y subtítulos de determinados vídeos.",
     "en": "Spanish translation for Steam covering the script, interface elements, graphics, and subtitles for selected videos.",
     "detail": {
-      "asset": "CHAOS-CHILD-ES-v1.0.0.zip",
+      "asset": "CHAOS-CHILD-ES-v1.0.1-Windows.zip",
       "es": {
         "features": [
           "Localización al castellano del guion, la interfaz y recursos gráficos.",
@@ -600,7 +600,7 @@
           "Descarga y extrae el ZIP completo. Abre Instalar.cmd.",
           "Confirma la carpeta del juego o búscala con Examinar. Pulsa Instalar y, cuando termine, inicia CHAOS;CHILD desde Steam."
         ],
-        "note": "La instalación se probó en una copia limpia con Committee of Zero 2.2.0. Desinstalar.cmd restaura los archivos de CoZ y conserva las partidas guardadas. Ejecútalo con el mismo usuario de Windows que instaló la traducción."
+        "note": "El instalador se probó con CoZ 2.2.0. Para actualizar desde v1.0.0, ejecuta el nuevo Instalar.cmd con el mismo usuario de Windows. Desinstalar.cmd restaura los archivos de CoZ y conserva las partidas. La revisión visual completa en juego sigue pendiente."
       },
       "en": {
         "features": [
@@ -614,7 +614,7 @@
           "Download and extract the complete ZIP. Run Instalar.cmd.",
           "Confirm the game folder or find it using Examinar (Browse). Choose Instalar (Install) and launch CHAOS;CHILD from Steam when installation is complete."
         ],
-        "note": "Installation was tested on a clean copy with Committee of Zero 2.2.0. Desinstalar.cmd restores CoZ files and preserves saved games. Run it from the Windows account that installed the translation."
+        "note": "The installer was tested with CoZ 2.2.0. To update from v1.0.0, run the new Instalar.cmd from the same Windows account. Desinstalar.cmd restores CoZ files and preserves saves. A full in-game visual review is still pending."
       }
     },
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/970570/capsule_616x353.jpg?t=1715703383",
