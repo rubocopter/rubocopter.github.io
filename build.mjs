@@ -166,6 +166,7 @@ for (const p of projects) {
   for (const lang of ['es', 'en']) {
     const d = p.detail[lang];
     if (!d || !d.features?.length || !d.requirements || !d.note || !Array.isArray(d.steps) || (p.version && !d.steps.length)) throw new Error('Incomplete project page: ' + p.repo + ' / ' + lang);
+    if (d.technical !== undefined && (!Array.isArray(d.technical) || d.technical.some(item => typeof item !== 'string' || !item.trim()))) throw new Error('Invalid technical work: ' + p.repo + ' / ' + lang);
   }
   if (p.video && (p.private || !/^[A-Za-z0-9_-]{11}$/.test(p.video.youtubeId) || !p.video.es || !p.video.en)) {
     throw new Error('Invalid project video: ' + p.repo);
@@ -258,7 +259,15 @@ function projectPage(p, lang) {
   const installation = d.steps.length ? `<section class="project-section" id="installation"><h2>${labels.install}</h2><ol class="project-steps">${d.steps.map(step => `<li>${escape(step)}</li>`).join('')}</ol></section>` : '';
   const art = visual(p);
   const related = projects.filter(q => q !== p && (p.series ? q.series === p.series : q.group === p.group)).sort((a,b) => p.series === 'science-adventure' ? a.seriesOrder-b.seriesOrder : 0).slice(0,3);
-  const gallery = p.gallery?.length ? `<section class="project-section project-gallery" id="gallery" aria-labelledby="gallery-title"><h2 id="gallery-title">${areaCopy[lang].gallery}</h2><div class="project-gallery-grid">${p.gallery.map(item => `<figure><a href="${prefix}assets/${escape(item.file)}"><img src="${prefix}assets/${escape(item.file)}" alt="${escape(item[lang])}" loading="lazy" decoding="async"></a><figcaption>${escape(item[lang])}</figcaption></figure>`).join('')}</div></section>` : '';
+  const technicalLabel = lang === 'es' ? 'Trabajo técnico' : 'Technical work';
+  const technical = d.technical?.length ? `<section class="project-section project-technical" id="technical" aria-labelledby="technical-title"><h2 id="technical-title">${technicalLabel}</h2><ul class="project-technical-grid">${d.technical.map(item => `<li>${escape(item)}</li>`).join('')}</ul></section>` : '';
+  const gallery = p.gallery?.length ? `<section class="project-section project-gallery" id="gallery" aria-labelledby="gallery-title"><h2 id="gallery-title">${areaCopy[lang].gallery}</h2><div class="project-gallery-grid">${p.gallery.map(item => `<figure><a data-gallery-image href="${prefix}assets/${escape(item.file)}"><img src="${prefix}assets/${escape(item.file)}" alt="${escape(item[lang])}" loading="lazy" decoding="async"></a><figcaption>${escape(item[lang])}</figcaption></figure>`).join('')}</div>
+<dialog class="gallery-viewer" aria-label="${areaCopy[lang].gallery}">
+<div class="gallery-viewer-panel">
+<div class="gallery-viewer-bar"><strong>${areaCopy[lang].gallery}</strong><button type="button" data-gallery-close aria-label="${lang === 'es' ? 'Cerrar visualizador' : 'Close viewer'}" autofocus>×</button></div>
+<figure class="gallery-viewer-picture"><img data-gallery-picture alt=""><figcaption class="gallery-viewer-caption" data-gallery-caption aria-live="polite"></figcaption></figure>
+<div class="gallery-viewer-controls"><button type="button" data-gallery-prev>${lang === 'es' ? '‹ Anterior' : '‹ Previous'}</button><span class="gallery-viewer-counter" data-gallery-counter aria-live="polite"></span><button type="button" data-gallery-next>${lang === 'es' ? 'Siguiente ›' : 'Next ›'}</button></div>
+</div></dialog></section>` : '';
   const videoLabel = lang === 'es' ? 'Vídeo' : 'Video';
   const video = p.video ? `<section class="project-section project-video" id="video" aria-labelledby="video-title"><h2 id="video-title">${videoLabel}</h2><iframe src="https://www.youtube-nocookie.com/embed/${p.video.youtubeId}" title="${escape(p.video[lang])}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><div class="actions"><a class="button" href="https://www.youtube.com/watch?v=${p.video.youtubeId}">${lang === 'es' ? 'Ver en YouTube' : 'Watch on YouTube'} ↗</a></div></section>` : '';
   return `<!doctype html>
@@ -267,7 +276,7 @@ function projectPage(p, lang) {
 <title>${escape(p.title)} · Onitaku</title>
 ${metadata(lang, projectPath(p), p.title + ' · Onitaku', p[lang], prefix, art)}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&amp;display=swap" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="${prefix}style.css"><script defer src="${prefix}release-live.js"></script></head>
+<link rel="stylesheet" href="${prefix}style.css"><script defer src="${prefix}release-live.js"></script>${gallery ? `<script defer src="${prefix}gallery-viewer.js"></script>` : ''}</head>
 <body class="page-project tone-${tone(p)}">
 <a class="skip" href="#main">${c.skip}</a>
 <header><div class="container header-inner"><a class="brand" href="${home}"><span class="brand-mark" lang="ja" aria-hidden="true">鬼</span><span class="brand-word">ONITAKU<span class="brand-dot">.</span></span></a>
@@ -282,8 +291,9 @@ ${metadata(lang, projectPath(p), p.title + ' · Onitaku', p[lang], prefix, art)}
 <div class="project-facts"><div><span>${lang === 'es' ? 'PLATAFORMA / TECNOLOGÍA' : 'PLATFORM / TECHNOLOGY'}</span><strong>${escape(p.tech)}</strong></div><div><span>${lang === 'es' ? 'ESTADO' : 'STATUS'}</span><strong>${version}</strong></div>${p.version?`<div class="project-file"><span>${lang === 'es' ? 'ARCHIVO' : 'FILE'}</span><strong ${releaseAttrs(p,'asset')} data-release-asset="${escape(p.detail.asset)}">${lang === 'es' ? 'Consultar la release' : 'See release'}</strong></div>`:''}</div></div>
 ${art ? `<div class="project-cover"><img src="${imageHref(prefix, art)}" referrerpolicy="no-referrer" alt="" fetchpriority="high">${p.coverSource ? `<a class="art-credit" href="${safeUrl(p.coverSource)}">${projectSlug(p) === 'yakuza-kenzan-es' ? 'SteamGridDB ↗' : lang === 'es' ? 'Arte del juego original ↗' : 'Original game artwork ↗'}</a>` : ''}</div>` : `<div class="project-cover project-placeholder" aria-hidden="true"><span>${tone(p) === 'translations' ? 'ES.' : 'LAB.'}</span><strong>${escape(p.title)}</strong></div>`}
 </section>
-<nav class="section-nav project-nav" aria-label="${lang === 'es' ? 'Contenido del proyecto' : 'Project contents'}"><a href="#overview">${isWip(p) ? (lang === 'es' ? 'Alcance' : 'Scope') : labels.features}</a>${d.steps.length ? `<a href="#installation">${labels.install}</a>` : ''}${p.gallery?.length ? `<a href="#gallery">${areaCopy[lang].gallery}</a>` : ''}${p.video ? `<a href="#video">${videoLabel}</a>` : ''}<a href="#compatibility">${labels.status}</a>${p.private ? '' : `<a href="#support">${labels.docs}</a>`}</nav>
+<nav class="section-nav project-nav" aria-label="${lang === 'es' ? 'Contenido del proyecto' : 'Project contents'}"><a href="#overview">${isWip(p) ? (lang === 'es' ? 'Alcance' : 'Scope') : labels.features}</a>${technical ? `<a href="#technical">${technicalLabel}</a>` : ''}${d.steps.length ? `<a href="#installation">${labels.install}</a>` : ''}${p.gallery?.length ? `<a href="#gallery">${areaCopy[lang].gallery}</a>` : ''}${p.video ? `<a href="#video">${videoLabel}</a>` : ''}<a href="#compatibility">${labels.status}</a>${p.private ? '' : `<a href="#support">${labels.docs}</a>`}</nav>
 <section class="project-section project-overview" id="overview"><div><h2>${isWip(p) ? (lang === 'es' ? 'Alcance del proyecto' : 'Project scope') : labels.features}</h2><ul class="project-features">${d.features.map(f => `<li>${escape(f)}</li>`).join('')}</ul></div><aside class="project-requirements"><h2>${p.group === 'wip' ? (lang === 'es' ? 'Entorno de desarrollo' : 'Development environment') : labels.requirements}</h2><p>${escape(d.requirements)}</p></aside></section>
+${technical}
 ${installation}
 ${gallery}${video ? `\n${video}` : ''}
 ${p.repo === 'penumbra_vr_framework' ? `<section class="project-section"><h2>${lang === 'es' ? 'El mod en movimiento' : 'The mod in action'}</h2><p>${lang === 'es' ? 'Primeros 18 minutos de Overture en VR.' : 'The first 18 minutes of Overture in VR.'}</p><div class="actions"><a class="button" href="https://www.youtube.com/watch?v=dc90jlH-tp0">${lang === 'es' ? 'Ver gameplay en YouTube' : 'Watch gameplay on YouTube'} ↗</a></div></section>` : ''}

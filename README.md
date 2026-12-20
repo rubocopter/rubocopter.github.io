@@ -22,6 +22,8 @@ Para proyectos sin publicación pública, utiliza la categoría `wip` (mods y he
 
 El campo `featured: true` incluye una publicación con imagen en la portada. La primera entrada destacada del catálogo ocupa el bloque principal. El campo opcional `gallery` contiene capturas locales con una ruta relativa a `assets/` (`file`) y pies de foto en ambos idiomas (`es`, `en`).
 
+El campo opcional `detail.es.technical` / `detail.en.technical` contiene una lista de trabajos técnicos concretos por idioma (herramientas, scripts, reconstrucción de recursos, integración y pruebas). Se muestra en una sección independiente; mantiene separados los resultados confirmados y las comprobaciones pendientes. Las capturas de `gallery` se abren en un visor integrado con navegación por teclado y táctil; los enlaces originales siguen funcionando si JavaScript no está disponible.
+
 El campo opcional `video` permite mostrar un reproductor de YouTube con `youtubeId` y títulos accesibles `es` y `en`. La ficha incluye un enlace directo al vídeo y un reproductor adaptable con carga diferida.
 
 El catálogo inicial se verificó contra GitHub el 4 de diciembre de 2026.

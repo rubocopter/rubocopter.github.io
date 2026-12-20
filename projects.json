@@ -23,7 +23,13 @@
           "Extrae el ZIP de la release y abre CoJ-VR.cmd. Selecciona la carpeta del juego e instala el mod.",
           "Inicia SteamVR y ejecuta el juego en D3D9. Para las siguientes sesiones utiliza Prepare play session."
         ],
-        "note": "Campaña de Steam completada por el autor con PS VR2 y Sense. La edición GOG y otros perfiles de mandos siguen siendo experimentales."
+        "note": "Campaña de Steam completada por el autor con PS VR2 y Sense. La edición GOG y otros perfiles de mandos siguen siendo experimentales.",
+        "technical": [
+          "Renderizado estereoscópico de la escena original en Direct3D 9, con seguimiento de cabeza y manos, desplazamiento físico a escala de habitación y giros suaves o por pasos.",
+          "Adaptación de las interacciones y animaciones de campaña a los mandos de movimiento, con agarres a dos manos, recarga gestual opcional, arco y equipo virtual.",
+          "HUD rediseñado para el visor, selección de equipo, menús manejables con mandos y subtítulos; escenas compatibles con presentación inmersiva o en modo cine.",
+          "Instalador que detecta el juego, prepara la sesión, selecciona resolución, permite actualizar el mod y reúne diagnósticos sin redistribuir el juego."
+        ]
       },
       "en": {
         "features": [
@@ -37,7 +43,13 @@
           "Extract the release ZIP, open CoJ-VR.cmd, select the game directory and install the mod.",
           "Start SteamVR and launch the game in D3D9. Use Prepare play session for subsequent sessions."
         ],
-        "note": "The author completed the Steam campaign with PS VR2 and Sense. The GOG build and other controller profiles remain experimental."
+        "note": "The author completed the Steam campaign with PS VR2 and Sense. The GOG build and other controller profiles remain experimental.",
+        "technical": [
+          "Game-rendered stereoscopic Direct3D 9 output with head and hand tracking, room-scale movement and smooth or snap turning.",
+          "Campaign interactions and animations adapted for motion controllers, including two-handed grips, optional gesture-based reloads, bow interactions and virtual equipment slots.",
+          "Headset-ready HUD, equipment selection, controller-operated menus and subtitles, with theater or immersive cinematics.",
+          "An installer detects the game, prepares a play session, selects resolution, updates the mod and gathers diagnostics without distributing the game."
+        ]
       }
     }
   },
@@ -65,7 +77,13 @@
           "Descarga el instalador, selecciona los juegos detectados y los componentes que quieras instalar.",
           "Inicia SteamVR y abre el juego normalmente."
         ],
-        "note": "Validado principalmente con PS VR2 Sense. Los paquetes Linux/Proton disponibles en la release y otros perfiles de mandos requieren más pruebas."
+        "note": "Validado principalmente con PS VR2 Sense. Los paquetes Linux/Proton disponibles en la release y otros perfiles de mandos requieren más pruebas.",
+        "technical": [
+          "Framework común que reúne Overture, Black Plague y Requiem y adapta sus diferencias de instalación e interacción.",
+          "Renderizado estereoscópico, seguimiento de cabeza y manos, locomoción a escala de habitación y opciones de confort.",
+          "Interacción directa con puertas, cajones, interruptores, objetos físicos y puzles mediante los mandos rastreados; menús e interfaz adaptados al visor.",
+          "Instalador común con detección de los juegos, componentes opcionales, reparación y desinstalación; las variantes Linux/Proton son experimentales."
+        ]
       },
       "en": {
         "features": [
@@ -79,7 +97,13 @@
           "Download the installer and select the detected games and optional components.",
           "Start SteamVR and launch the game normally."
         ],
-        "note": "Primarily validated with PS VR2 Sense. Linux/Proton packages available in the release and other controller profiles require further testing."
+        "note": "Primarily validated with PS VR2 Sense. Linux/Proton packages available in the release and other controller profiles require further testing.",
+        "technical": [
+          "One framework for Overture, Black Plague and Requiem, accommodating their different installations and interactions.",
+          "Stereoscopic rendering, head and hand tracking, room-scale movement and comfort settings.",
+          "Direct interaction with doors, drawers, switches, physics objects and puzzles using tracked controllers, with headset-ready menus and interface.",
+          "A shared installer detects the games and offers optional components, repair and removal; Linux/Proton overlays remain experimental."
+        ]
       }
     }
   },
@@ -106,7 +130,13 @@
           "Inicia el runtime OpenXR de tu visor y el juego. Selecciona CRToiPrototype-Win64-Shipping.exe en UEVR e inyecta usando OpenXR.",
           "Si usas Sense, selecciona en SteamVR la asignación comunitaria de Oni. Consulta el README para la alternativa local."
         ],
-        "note": "Probado por el autor con PS VR2 Sense, SteamVR y UEVR OpenXR. Algunas poses e interacciones son experimentales."
+        "note": "Probado por el autor con PS VR2 Sense, SteamVR y UEVR OpenXR. Algunas poses e interacciones son experimentales.",
+        "technical": [
+          "Perfil UEVR para OpenXR que separa la orientación de la cámara del control de las manos del juego; apuntado 6DoF y agarre a dos manos experimental.",
+          "Conservación de las animaciones originales en interacciones, curación y desplazamientos; seguimiento contextual de objetos e inspección.",
+          "Salud y menús que acompañan la vista del visor, con indicadores contextuales vinculados a la interacción.",
+          "Corrección de artefactos de color mediante Native Stereo Fix en v1.0.2; perfil y asignación PS VR2 Sense publicada en SteamVR."
+        ]
       },
       "en": {
         "features": [
@@ -120,7 +150,13 @@
           "Start your headset's OpenXR runtime and the game. Select CRToiPrototype-Win64-Shipping.exe in UEVR and inject using OpenXR.",
           "For Sense, select Oni's community controller layout in SteamVR. See the README for the local alternative."
         ],
-        "note": "Tested by the author with PS VR2 Sense, SteamVR and UEVR OpenXR. Some poses and interactions are experimental."
+        "note": "Tested by the author with PS VR2 Sense, SteamVR and UEVR OpenXR. Some poses and interactions are experimental.",
+        "technical": [
+          "An OpenXR UEVR profile separating head orientation from tracked in-game hands, with 6DoF aiming and experimental two-handed grip.",
+          "Preserves original animations for interactions, healing and traversal, with contextual object tracking and inspection.",
+          "Headset-following health and menus with contextual interaction indicators.",
+          "v1.0.2 addresses color artifacts via Native Stereo Fix; a tested PS VR2 Sense layout is available in SteamVR."
+        ]
       }
     }
   },
@@ -147,7 +183,13 @@
           "Extrae el ZIP, abre Boltgun VR.cmd y elige la instalación del perfil correspondiente a tus mandos.",
           "Inicia el juego y la interfaz de UEVR desde el menú. Selecciona OpenXR e inyecta manualmente."
         ],
-        "note": "PS VR2 Sense es la configuración probada. Las asignaciones adicionales de v1.1.1 y los componentes 3D opcionales tienen limitaciones documentadas."
+        "note": "PS VR2 Sense es la configuración probada. Las asignaciones adicionales de v1.1.1 y los componentes 3D opcionales tienen limitaciones documentadas.",
+        "technical": [
+          "Perfil UEVR para OpenXR con locomoción orientada por la cabeza, control mediante mandos y selección de equipo adaptada a VR.",
+          "Representación 3D opcional de equipamiento con modelos del propio juego y posibilidad de conservar los sprites originales si no se puede cargar un modelo.",
+          "Guanteletes rastreados, paneles de menú estables, escala de códice configurable y señales visuales periféricas en VR.",
+          "Asignaciones PS VR2 Sense y Oculus Touch; v1.1.1 añade perfiles experimentales de Index, Vive y WMR sin darlos por validados."
+        ]
       },
       "en": {
         "features": [
@@ -161,7 +203,13 @@
           "Extract the ZIP, open Boltgun VR.cmd and choose the profile installation matching your controllers.",
           "Launch the game and UEVR frontend from the menu. Select OpenXR and inject manually."
         ],
-        "note": "PS VR2 Sense is the tested configuration. Additional v1.1.1 bindings and optional 3D components have documented limitations."
+        "note": "PS VR2 Sense is the tested configuration. Additional v1.1.1 bindings and optional 3D components have documented limitations.",
+        "technical": [
+          "An OpenXR UEVR profile with head-oriented locomotion, motion controller input and VR-adapted equipment selection.",
+          "Optional tracked 3D equipment using meshes already in the game, with fallback to original sprites when assets cannot be loaded.",
+          "Tracked gauntlets, stable menu panels, adjustable Codex scale and peripheral visual feedback in VR.",
+          "PS VR2 Sense and Oculus Touch layouts; v1.1.1 adds experimental Index, Vive and WMR bindings without claiming headset validation."
+        ]
       }
     }
   },
@@ -189,7 +237,12 @@
           "Extrae y copia el contenido del ZIP junto al ejecutable del juego.",
           "Ejecuta Instalar.cmd o arrastra sobre él la carpeta del juego."
         ],
-        "note": "Validado a nivel de recursos. Queda pendiente una revisión visual de toda la campaña en VR. Para desinstalar, verifica los archivos desde Steam y elimina Instalar.cmd y traduccion-es."
+        "note": "Validado a nivel de recursos. Queda pendiente una revisión visual de toda la campaña en VR. Para desinstalar, verifica los archivos desde Steam y elimina Instalar.cmd y traduccion-es.",
+        "technical": [
+          "Localización de menús, HUD, objetivos, tutorial, radio y subtítulos de campaña y escenas adicionales de la edición VR, manteniendo las voces originales.",
+          "Preparación de parches binarios VCDIFF para reconstruir únicamente los recursos traducidos a partir de los archivos del propio jugador.",
+          "Instalador con Xdelta y comprobación SHA-256 de la versión y los recursos de origen; la descarga no incluye los archivos originales del juego."
+        ]
       },
       "en": {
         "features": [
@@ -203,7 +256,12 @@
           "Extract and copy the ZIP contents alongside the game executable.",
           "Run Instalar.cmd or drag the game directory onto it."
         ],
-        "note": "Resource-level validation is complete. A full visual campaign review in VR remains pending. To uninstall, verify files in Steam and remove Instalar.cmd and traduccion-es."
+        "note": "Resource-level validation is complete. A full visual campaign review in VR remains pending. To uninstall, verify files in Steam and remove Instalar.cmd and traduccion-es.",
+        "technical": [
+          "Spanish menus, HUD, objectives, tutorial, radio and campaign/extra-scene subtitles for the VR edition, with original voices preserved.",
+          "Binary VCDIFF patches reconstruct translated resources from the player's own game files.",
+          "The Xdelta-based installer checks source version and file hashes; the download does not contain original game resources."
+        ]
       }
     },
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3844740/421fcb71f57ebab64544140e59bfa40e7447308f/capsule_616x353.jpg?t=1789664533",
@@ -234,7 +292,12 @@
           "Haz una copia de seguridad del archivo UserData/languages.txt que ya exista.",
           "Descarga languages.txt desde el repositorio y cópialo en UserData. Si el framework ofrece un selector, elige Español."
         ],
-        "note": "Se ha aplicado una primera pasada editorial a parte de las cadenas. La revisión contextual completa y la validación dentro del juego siguen pendientes. El archivo está preparado para la plantilla v1 del framework."
+        "note": "Se ha aplicado una primera pasada editorial a parte de las cadenas. La revisión contextual completa y la validación dentro del juego siguen pendientes. El archivo está preparado para la plantilla v1 del framework.",
+        "technical": [
+          "Localización de menús, opciones, tutoriales, galería de tiro, diálogos y textos de misión, con una primera pasada editorial.",
+          "Adaptación de las cadenas a la plantilla v1 de Universal Translation Framework de Gabrihellzin, conservando el formato que espera el cargador.",
+          "Distribución ligera de un único archivo languages.txt; actualización y reversión mediante la copia del archivo anterior, sin incluir el juego ni dependencias."
+        ]
       },
       "en": {
         "features": [
@@ -249,7 +312,12 @@
           "Back up the existing UserData/languages.txt file.",
           "Download languages.txt from the repository and copy it into UserData. Select Español in the framework selector if one is available."
         ],
-        "note": "An initial editorial pass has been applied to part of the strings. Full contextual review and in-game validation are still pending. The file targets framework template v1."
+        "note": "An initial editorial pass has been applied to part of the strings. Full contextual review and in-game validation are still pending. The file targets framework template v1.",
+        "technical": [
+          "Spanish menus, settings, tutorials, shooting-range prompts, dialogue and mission text, with an initial editorial pass.",
+          "Strings adapted to Gabrihellzin's Universal Translation Framework v1 template and its expected format.",
+          "A lightweight single-language-file distribution, with restoration via the previous file; no game or third-party dependencies included."
+        ]
       }
     },
     "statusLabel": {
@@ -281,7 +349,13 @@
           "Ejecuta el instalador y selecciona la carpeta que contiene FATAL_FRAME_MOL.exe. Pulsa Comprobar.",
           "Pulsa Instalar / actualizar, espera a que termine e inicia el juego."
         ],
-        "note": "Menús comprobados; la revisión de la historia completa sigue pendiente. Los mods que sustituyan los mismos archivos pueden verse afectados. Conserva la carpeta de respaldo para restaurar el estado anterior."
+        "note": "Menús comprobados; la revisión de la historia completa sigue pendiente. Los mods que sustituyan los mismos archivos pueden verse afectados. Conserva la carpeta de respaldo para restaurar el estado anterior.",
+        "technical": [
+          "Revisión y adaptación al castellano de los textos de la versión inglesa de PC.",
+          "Localización de elementos gráficos y tutoriales además de las cadenas de texto, cuidando su presentación en la interfaz.",
+          "Instalador independiente con comprobación previa del juego, aplicación de los recursos y respaldo del estado anterior de cada archivo sustituido.",
+          "Restauración de la última instalación, incluidos cambios previos de otros mods presentes en la copia de seguridad; la historia completa requiere una partida de revisión."
+        ]
       },
       "en": {
         "features": [
@@ -295,7 +369,13 @@
           "Run it, select the folder containing FATAL_FRAME_MOL.exe and choose Comprobar (Check).",
           "Choose Instalar / actualizar (Install / update), wait for completion and launch the game."
         ],
-        "note": "Menus have been checked; a complete story playthrough remains pending. Mods replacing the same files may be affected. Keep the backup folder to restore the previous state."
+        "note": "Menus have been checked; a complete story playthrough remains pending. Mods replacing the same files may be affected. Keep the backup folder to restore the previous state.",
+        "technical": [
+          "Spanish adaptation of the English PC game text.",
+          "Localized graphics and tutorials as well as text strings, with attention to interface presentation.",
+          "Standalone installer checks the game, applies resources and backs up the replaced files.",
+          "Restores the pre-installation files, including previous mod changes if present in the backup; a full playthrough review is pending."
+        ]
       }
     },
     "nexus": "https://www.nexusmods.com/fatalframemaskofthelunareclipse/mods/23"
@@ -325,7 +405,13 @@
           "Haz una copia de seguridad de todos los archivos que vayas a sustituir.",
           "Copia binary directamente a la carpeta que contiene FATAL_FRAME_MOBW.exe, acepta la sustitución de archivos e inicia el juego."
         ],
-        "note": "Beta: revisión completa en juego y de textos en contexto pendiente. La instalación manual sobrescribe archivos y no realiza copias automáticamente."
+        "note": "Beta: revisión completa en juego y de textos en contexto pendiente. La instalación manual sobrescribe archivos y no realiza copias automáticamente.",
+        "technical": [
+          "Traducción al castellano de diálogos, subtítulos, menús y documentos desde la edición inglesa de PC.",
+          "Adaptación de archivos de texto, recursos de interfaz y tutoriales gráficos, con tipografía preparada para los caracteres españoles.",
+          "Clasificación de recursos extraídos, revisión de términos y validaciones estáticas; los textos integrados en imágenes requieren además comprobación visual.",
+          "Instalación manual con los archivos de texto, layout y fuente preparados para su carpeta original; la revisión de la historia completa en juego sigue pendiente."
+        ]
       },
       "en": {
         "features": [
@@ -339,7 +425,13 @@
           "Back up every file you intend to replace.",
           "Copy binary directly into the folder containing FATAL_FRAME_MOBW.exe, accept file replacement and launch the game."
         ],
-        "note": "Beta: full playthrough and contextual text review remain pending. Manual installation overwrites files and does not create backups automatically."
+        "note": "Beta: full playthrough and contextual text review remain pending. Manual installation overwrites files and does not create backups automatically.",
+        "technical": [
+          "Spanish dialogue, subtitles, menus and documents based on the English PC edition.",
+          "Adapted text, interface and graphical tutorial resources, with fonts prepared for Spanish characters.",
+          "Extracted-resource classification and static checks; image text also requires visual inspection.",
+          "Manual installation of text, layout and font resources; the complete story still needs an in-game review."
+        ]
       }
     },
     "nexus": "https://www.nexusmods.com/fatalframemaidenofblackwater/mods/37"
@@ -370,7 +462,13 @@
           "Descarga el instalador CLI de la versión v1.2.0 y comprueba su SHA-256 con el archivo SHA256SUMS.txt de la release.",
           "Sigue los comandos de las notas de la versión en PowerShell. Indica como destino la carpeta languagebarrier y crea un respaldo nuevo fuera de ella."
         ],
-        "note": "La instalación y la restauración se verificaron en una copia aislada de CoZ. Esta versión no se ha probado dentro del juego durante la revisión. Para la v1.2.0, usa la descarga de GitHub."
+        "note": "La instalación y la restauración se verificaron en una copia aislada de CoZ. Esta versión no se ha probado dentro del juego durante la revisión. Para la v1.2.0, usa la descarga de GitHub.",
+        "technical": [
+          "Localización narrativa al castellano sobre Committee of Zero, con revisión editorial de terminología, voces de personajes y coherencia de las rutas.",
+          "Herramientas de procesamiento y comprobación de guiones: correspondencia de identificadores, controles de texto, caracteres y reconstrucción del formato del juego.",
+          "Reconstrucción de gráficos de portada, menú, avisos y otras pantallas de interfaz; corrección de la correspondencia de glifos españoles.",
+          "Instalador CLI que comprueba archivos de origen y conserva respaldos de restauración. Se realizan pruebas estáticas y de recuperación separadas de la comprobación en juego."
+        ]
       },
       "en": {
         "features": [
@@ -384,7 +482,13 @@
           "Download the v1.2.0 CLI installer and verify its SHA-256 using the release's SHA256SUMS.txt file.",
           "Follow the PowerShell commands in the release notes. Target the languagebarrier folder and create a new backup outside that folder."
         ],
-        "note": "Installation and restoration were verified on an isolated CoZ copy. This version was not tested in-game during the review. Use the GitHub download for v1.2.0."
+        "note": "Installation and restoration were verified on an isolated CoZ copy. This version was not tested in-game during the review. Use the GitHub download for v1.2.0.",
+        "technical": [
+          "Spanish narrative localization built on Committee of Zero with editorial review of terminology, character voices and route consistency.",
+          "Script processing and checks for identifiers, text control codes, character coverage and reconstruction.",
+          "Localized cover, menus, notices and interface graphics, plus corrected Spanish glyph mapping.",
+          "CLI installer checks source files and keeps recovery backups; static and restoration checks are separate from in-game validation."
+        ]
       }
     },
     "nexus": "https://www.nexusmods.com/chaosheadnoah/mods/1",
@@ -415,7 +519,13 @@
           "Descarga y extrae el ZIP completo. Abre Instalar.cmd.",
           "Confirma la carpeta detectada o selecciona la que contiene Game.exe. Pulsa Instalar y, cuando termine, inicia el juego desde Steam."
         ],
-        "note": "Para actualizar desde v1.0.0, cierra el juego y ejecuta el Instalar.cmd del nuevo ZIP. El instalador conserva el respaldo original de CoZ."
+        "note": "Para actualizar desde v1.0.0, cierra el juego y ejecuta el Instalar.cmd del nuevo ZIP. El instalador conserva el respaldo original de CoZ.",
+        "technical": [
+          "Traducción al castellano sobre la edición Steam con Committee of Zero 1.1.0, conservando las mejoras del parche base.",
+          "Revisión de la presentación de los textos: v1.0.1 mejora los puntos suspensivos y la maquetación de las 21 pantallas de introducción.",
+          "Instalador gráfico que detecta bibliotecas Steam y valida la base exacta antes de modificar archivos.",
+          "Actualizaciones que conservan el respaldo original de CoZ, con desinstalación probada de forma aislada."
+        ]
       },
       "en": {
         "features": [
@@ -429,7 +539,13 @@
           "Download and extract the complete ZIP. Run Instalar.cmd.",
           "Confirm the detected folder or select the one containing Game.exe. Choose Instalar (Install) and launch the game from Steam once installation is complete."
         ],
-        "note": "To update from v1.0.0, close the game and run Instalar.cmd from the new ZIP. The installer preserves the original CoZ backup."
+        "note": "To update from v1.0.0, close the game and run Instalar.cmd from the new ZIP. The installer preserves the original CoZ backup.",
+        "technical": [
+          "Spanish localization built on the Steam edition and Committee of Zero 1.1.0.",
+          "Text presentation review: v1.0.1 improves ellipses and the layout of all 21 introduction screens.",
+          "Graphical installer detects Steam libraries and checks compatible source files before modification.",
+          "Updates preserve the original CoZ backup for restoration."
+        ]
       }
     },
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1111380/capsule_616x353.jpg?t=1715703445",
@@ -453,7 +569,13 @@
         ],
         "requirements": "En desarrollo para la edición de Steam en Windows.",
         "steps": [],
-        "note": "Se han realizado comprobaciones de guion y recursos sin ejecutar el juego. Quedan textos y gráficos por revisar y falta confirmar la carga en juego. Sin descarga pública."
+        "note": "Se han realizado comprobaciones de guion y recursos sin ejecutar el juego. Quedan textos y gráficos por revisar y falta confirmar la carga en juego. Sin descarga pública.",
+        "technical": [
+          "Traducción de guion e interfaz al castellano, con revisión editorial por escenas y comprobación de correspondencia entre textos y recursos nativos.",
+          "Reconstrucción de rótulos en texturas del escenario: se adaptan carteles, embalajes y variantes de iluminación conservando logotipos, transparencia y regiones gráficas no modificadas.",
+          "Revisión de los fotogramas de vídeo y adaptación de texto visible, sin inventar inscripciones ilegibles ni adjudicar contexto sin evidencia.",
+          "Herramientas para validar recursos, comparar huellas de archivos y probar instalación, reinstalación y restauración en copias aisladas. Aún no hay candidato final ni validación en juego."
+        ]
       },
       "en": {
         "features": [
@@ -462,7 +584,13 @@
         ],
         "requirements": "In development for the Windows Steam edition.",
         "steps": [],
-        "note": "Script and asset checks were performed offline. Some text and graphics still need review and in-game validation is pending. No public download."
+        "note": "Script and asset checks were performed offline. Some text and graphics still need review and in-game validation is pending. No public download.",
+        "technical": [
+          "Spanish script and interface localization with scene-based editorial review and checks against native resources.",
+          "Reconstructed scene graphics, including signs, packaging and lighting variants while preserving logos, transparency and untouched regions.",
+          "Video-frame review and adaptation of legible on-screen text; ambiguous entries stay unresolved until supported by evidence.",
+          "Resource checks, file hashes and isolated installation/restoration tests; no final candidate or in-game validation yet."
+        ]
       }
     },
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1111390/capsule_616x353.jpg?t=1715703441",
@@ -484,7 +612,13 @@
         ],
         "requirements": "Proyecto de investigación dirigido a desarrolladores. Consulta los requisitos de compilación y el mapa de documentación del repositorio.",
         "steps": [],
-        "note": "Sin release para jugadores. La reconstrucción completa de escenas de juegos reales y la presentación en visores VR siguen pendientes de validación."
+        "note": "Sin release para jugadores. La reconstrucción completa de escenas de juegos reales y la presentación en visores VR siguen pendientes de validación.",
+        "technical": [
+          "Investigación de cómo alimentar técnicas modernas de reconstrucción temporal con color, profundidad, vectores de movimiento, jitter e historial procedentes de renderizadores antiguos.",
+          "Entornos controlados para comprobar la semántica temporal: profundidad legible, matrices de cámara, movimiento de referencia y reinicio del historial.",
+          "Experimentos de transporte y sincronización de recursos entre procesos x86/x64 y Direct3D 9/10/11/12, con separación del historial por ojo en pruebas sintéticas.",
+          "Prototipos aislados de reconstrucción XeSS y arranque OpenXR. Estos resultados no equivalen a reconstrucción temporal validada en un juego ni en visor."
+        ]
       },
       "en": {
         "features": [
@@ -494,7 +628,13 @@
         ],
         "requirements": "Developer-oriented research project. See the repository's build requirements and documentation map.",
         "steps": [],
-        "note": "No player release. Complete reconstruction of real game scenes and VR headset presentation remain to be validated."
+        "note": "No player release. Complete reconstruction of real game scenes and VR headset presentation remain to be validated.",
+        "technical": [
+          "Research into feeding modern temporal reconstruction with color, depth, motion vectors, jitter and history from legacy renderers.",
+          "Controlled harnesses verify temporal input semantics: readable depth, camera matrices, ground-truth motion and history reset.",
+          "Resource transport and synchronization experiments across x86/x64 processes and Direct3D 9/10/11/12, including synthetic per-eye history isolation.",
+          "Isolated XeSS reconstruction and OpenXR bootstrap probes. These do not establish reconstructed game output or headset validation."
+        ]
       }
     },
     "localCover": "assets/ltr-bridge.svg"
@@ -513,7 +653,12 @@
         ],
         "requirements": "Investigación para PCVR en Windows.",
         "steps": [],
-        "note": "Las pruebas acotadas con visor han mostrado estéreo y seguimiento de cabeza. Queda por resolver la calidad visual y validar una experiencia completa. Sin descarga pública."
+        "note": "Las pruebas acotadas con visor han mostrado estéreo y seguimiento de cabeza. Queda por resolver la calidad visual y validar una experiencia completa. Sin descarga pública.",
+        "technical": [
+          "Investigación en curso de captura de la escena y reconstrucción estereoscópica experimental para un juego de PC.",
+          "Pruebas de presentación mediante OpenXR y seguimiento rotacional de la cabeza (3DoF).",
+          "La producción de dos imágenes coherentes con profundidad y el funcionamiento en visor siguen siendo objetivos de investigación."
+        ]
       },
       "en": {
         "features": [
@@ -522,7 +667,12 @@
         ],
         "requirements": "Windows PCVR research.",
         "steps": [],
-        "note": "Limited headset trials have demonstrated stereo and head tracking. Visual quality and a complete experience remain to be validated. No public download."
+        "note": "Limited headset trials have demonstrated stereo and head tracking. Visual quality and a complete experience remain to be validated. No public download.",
+        "technical": [
+          "Ongoing research into scene capture and experimental stereoscopic reconstruction for a PC game.",
+          "OpenXR presentation experiments and rotational head tracking (3DoF).",
+          "Consistent depth-correct eye images and headset operation remain research goals."
+        ]
       }
     },
     "group": "wip",
@@ -544,7 +694,12 @@
         ],
         "requirements": "Resident Evil 2 Remake para PC y REFramework.",
         "steps": [],
-        "note": "Prototipo con pruebas limitadas de persistencia entre campañas. El alcance completo sigue pendiente y no hay descarga pública."
+        "note": "Prototipo con pruebas limitadas de persistencia entre campañas. El alcance completo sigue pendiente y no hay descarga pública.",
+        "technical": [
+          "Prototipo de persistencia de recogidas de recursos entre las campañas vinculadas de Leon A y Claire B.",
+          "Investigación de la coherencia de consecuencias compartidas entre partidas y su impacto en el equilibrio de recursos.",
+          "Proyecto experimental sin descarga pública; su alcance no equivale a una campaña completa validada."
+        ]
       },
       "en": {
         "features": [
@@ -553,7 +708,12 @@
         ],
         "requirements": "Resident Evil 2 Remake for PC and REFramework.",
         "steps": [],
-        "note": "Prototype with limited cross-campaign persistence testing. The full scope remains pending and there is no public download."
+        "note": "Prototype with limited cross-campaign persistence testing. The full scope remains pending and there is no public download.",
+        "technical": [
+          "Prototype persistence of item pickups across linked Leon A and Claire B campaigns.",
+          "Research into consistent shared consequences between playthroughs and their effect on resource balance.",
+          "Experimental project with no public download; the prototype is not a validated full campaign."
+        ]
       }
     },
     "group": "wip",
@@ -633,7 +793,13 @@
           "Descarga y extrae el ZIP completo. Abre Instalar.cmd.",
           "Confirma la carpeta del juego o búscala con Examinar. Pulsa Instalar y, cuando termine, inicia CHAOS;CHILD desde Steam."
         ],
-        "note": "El instalador se probó con CoZ 2.2.0. Para actualizar desde v1.0.0, ejecuta el nuevo Instalar.cmd con el mismo usuario de Windows. Desinstalar.cmd restaura los archivos de CoZ y conserva las partidas. La revisión visual completa en juego sigue pendiente."
+        "note": "El instalador se probó con CoZ 2.2.0. Para actualizar desde v1.0.0, ejecuta el nuevo Instalar.cmd con el mismo usuario de Windows. Desinstalar.cmd restaura los archivos de CoZ y conserva las partidas. La revisión visual completa en juego sigue pendiente.",
+        "technical": [
+          "Traducción del guion, interfaz y gráficos al castellano sobre Committee of Zero, conservando las mejoras del parche base.",
+          "Adaptación de imágenes con texto integrado, fuentes con glifos españoles generados a partir de Noto Sans CJK JP y subtítulos de determinados vídeos.",
+          "Preparación de diferencias binarias VCDIFF y validación de archivos de origen con SHA-256, sin incluir los archivos originales del juego.",
+          "Instalador gráfico con detección de Steam y respaldo por instalación; restaura los 14 archivos gestionados y conserva las partidas guardadas."
+        ]
       },
       "en": {
         "features": [
@@ -647,7 +813,13 @@
           "Download and extract the complete ZIP. Run Instalar.cmd.",
           "Confirm the game folder or find it using Examinar (Browse). Choose Instalar (Install) and launch CHAOS;CHILD from Steam when installation is complete."
         ],
-        "note": "The installer was tested with CoZ 2.2.0. To update from v1.0.0, run the new Instalar.cmd from the same Windows account. Desinstalar.cmd restores CoZ files and preserves saves. A full in-game visual review is still pending."
+        "note": "The installer was tested with CoZ 2.2.0. To update from v1.0.0, run the new Instalar.cmd from the same Windows account. Desinstalar.cmd restores CoZ files and preserves saves. A full in-game visual review is still pending.",
+        "technical": [
+          "Spanish scripts, interface and graphics built on Committee of Zero while preserving its improvements.",
+          "Adapted image text, Spanish glyphs generated from Noto Sans CJK JP and subtitles for selected videos.",
+          "VCDIFF binary differences and SHA-256 source validation without distributing original game files.",
+          "Graphical Steam-aware installer backs up each installation and restores 14 managed files without changing saves."
+        ]
       }
     },
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/970570/capsule_616x353.jpg?t=1715703383",
@@ -672,7 +844,7 @@
           "Shippori Mincho en cinemáticas, opciones de diálogo y menús de pausa, incluidos Mapa, Equipo, Aptitudes y Logros.",
           "Instalación y actualización en la misma carpeta de Recomp, con respaldo del motor oficial y los EBOOT."
         ],
-        "requirements": "Windows x64, copia japonesa BLJM60064 v1.00, Kenzan Recomp v1.2.0 y el parche inglés de majDima (Patch 16) aplicado.",
+        "requirements": "Windows x64, copia japonesa BLJM60064 v1.00, Kenzan Recomp v1.2.0 y el parche inglés de majDima (Patch 16) aplicado. Atención: ModDB ofrece ahora Patch 17, sin compatibilidad verificada con rc.3.",
         "steps": [
           "Instala el juego y aplica el Patch 16 desde Kenzan Launcher. Deja English seleccionado.",
           "Cierra el juego y el launcher. Extrae el ZIP completo y abre Kenzan_ES_Setup.exe.",
@@ -681,7 +853,13 @@
           "Las actualizaciones oficiales siguen disponibles. Si el launcher se reinicia al actualizar, ciérralo y vuelve a entrar con Kenzan ES.exe. El acceso reaplica la traducción si reconoce los archivos sustituidos y avisa si el motor requiere una nueva versión del parche.",
           "Para retirar el parche, cierra Recomp y abre Kenzan_ES_Setup.exe. Selecciona la misma carpeta y pulsa Restaurar."
         ],
-        "note": "Esta candidata requiere el parche inglés Patch 16 y no es compatible con Patch 15. Actualiza los diálogos y textos de combate modificados en Patch 16. La revisión visual completa sigue pendiente."
+        "note": "Esta candidata requiere el parche inglés Patch 16 y no es compatible con Patch 15. Actualiza los diálogos y textos de combate modificados en Patch 16. La revisión visual completa sigue pendiente. La descarga actual de ModDB ofrece Patch 17, que todavía no se ha verificado con rc.3. Conserva una copia de Patch 16 que funcione; no lo sustituyas por Patch 17. No se ha localizado una descarga oficial de Patch 16 que pueda recomendarse.",
+        "technical": [
+          "Localización al castellano de subtítulos, diálogos, menús, mapas y cartelas de capítulo para el motor nativo Kenzan Recomp.",
+          "Adaptación tipográfica con Shippori Mincho en cinemáticas, opciones y menús; el instalador reconstruye los iconos que necesita a partir de la copia local.",
+          "Distribución mediante diferencias binarias para reconstruir recursos traducidos y aplicar los cambios del motor, verificando los archivos de origen y conservando el motor oficial y EBOOT de respaldo.",
+          "Acceso Kenzan ES.exe que comprueba los módulos tras actualizar Recomp y reaplica los cambios cuando reconoce la base; advierte si encuentra una incompatible."
+        ]
       },
       "en": {
         "features": [
@@ -689,7 +867,7 @@
           "Shippori Mincho in cinematics, dialogue choices and pause menus, including Map, Equipment, Abilities and Completion List.",
           "Installs and updates in the same Recomp folder, with backups of the official engine and EBOOT files."
         ],
-        "requirements": "Windows x64, a Japanese BLJM60064 v1.00 copy, Kenzan Recomp v1.2.0 and majDima’s English Patch 16 applied in Recomp.",
+        "requirements": "Windows x64, a Japanese BLJM60064 v1.00 copy, Kenzan Recomp v1.2.0 and majDima’s English Patch 16 applied in Recomp. Note: ModDB now offers Patch 17, whose compatibility with rc.3 has not been verified.",
         "steps": [
           "Install the game and apply English Patch 16 through Kenzan Launcher. Keep English selected.",
           "Close the game and launcher. Extract the full ZIP and run Kenzan_ES_Setup.exe.",
@@ -698,7 +876,13 @@
           "Official updates are still available. If the launcher restarts after an update, close it and reopen through Kenzan ES.exe. The shortcut reapplies the patch if it recognises the replaced files and alerts you if the engine requires a newer translation patch.",
           "To remove the patch, close Recomp and open Kenzan_ES_Setup.exe. Select the same folder and click Restaurar (Restore)."
         ],
-        "note": "This pre-release requires English Patch 16 and is not compatible with Patch 15. It updates dialogue and combat text changed in Patch 16. Full visual testing remains pending."
+        "note": "This pre-release requires English Patch 16 and is not compatible with Patch 15. It updates dialogue and combat text changed in Patch 16. Full visual testing remains pending. The current ModDB download provides Patch 17, which has not been verified with rc.3. Keep your working Patch 16 copy; do not substitute Patch 17. No verified official Patch 16 download is currently known.",
+        "technical": [
+          "Spanish subtitles, dialogue, menus, maps and chapter cards for native Kenzan Recomp.",
+          "Shippori Mincho adaptations for cinematics, choices and menus; the installer reconstructs needed icons from the local game.",
+          "Binary differences reconstruct translated resources and engine changes after source validation, with backups of the original engine and EBOOT files.",
+          "Kenzan ES.exe checks updated Recomp modules and reapplies known changes, warning when the base is incompatible."
+        ]
       }
     },
     "officialCover": "https://cdn2.steamgriddb.com/thumb/3b8bd20e50aea15ded3bf5f1d36e3565.jpg",
@@ -721,7 +905,14 @@
         ],
         "requirements": "Ediciones compatibles por confirmar.",
         "steps": [],
-        "note": "La versión de pruebas incluye ajustes de saltos de línea y de la barra de opciones de diálogo. Queda revisar en juego los cortes de texto y los gráficos. Sin descarga pública."
+        "note": "La versión de pruebas incluye ajustes de saltos de línea y de la barra de opciones de diálogo. Queda revisar en juego los cortes de texto y los gráficos. Sin descarga pública.",
+        "technical": [
+          "Retraducción directa del japonés al castellano de los tres juegos, con glosario de nombres, referencias y revisión de tono y continuidad entre escenas.",
+          "Herramientas de extracción, edición y reconstrucción de los mensajes conservando identificadores, comandos del motor, opciones y avances de ventana.",
+          "Compositor dinámico de diálogos y scripts para redistribuir líneas según las métricas de fuente y el ancho disponible; se corrigen palabras aisladas, espacios introducidos al unir fragmentos y desbordamientos sin alterar las pausas de guion.",
+          "Reconstrucción de recursos gráficos como expedientes, carteles y elementos de interfaz, revisando legibilidad, cortes, continuidad de atlas y correspondencia con los originales japoneses.",
+          "Comprobaciones automatizadas de correspondencia de mapas, glifos, recursos y reconstrucción reproducible del compositor; integración con respaldos y recuperación. El texto de los tres juegos está integrado en una copia de prueba; revisión editorial, gráfica y validación en juego todavía pendientes."
+        ]
       },
       "en": {
         "features": [
@@ -730,7 +921,14 @@
         ],
         "requirements": "Compatible editions to be confirmed.",
         "steps": [],
-        "note": "The test build includes dialogue layout adjustments. In-game text and graphics checks are pending. No public download."
+        "note": "The test build includes dialogue layout adjustments. In-game text and graphics checks are pending. No public download.",
+        "technical": [
+          "Japanese-to-Spanish retranslation of all three games, with names, terminology and dialogue continuity reviewed against the original.",
+          "Script tools extract and rebuild messages while preserving identifiers, engine commands, choices and page advances.",
+          "Dynamic dialogue composition and line-fitting tools account for font metrics and available width, addressing isolated words, excess spaces and overflow without changing script pauses.",
+          "Rebuilt evidence, signs and UI graphics, checked for legibility, atlas continuity and correspondence with the Japanese originals.",
+          "Automated checks for maps, glyphs, resources and reproducible dialogue composition, with integration backups and recovery. All three scripts are integrated into a test build; editorial, visual and in-game validation remain open."
+        ]
       }
     },
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/capsule_616x353.jpg?t=1768866317",

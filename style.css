@@ -27,3 +27,27 @@ h1{font-size:clamp(3.2rem,7.2vw,7.25rem);font-weight:780;line-height:.96;letter-
 @media(max-width:720px){.brand-mark{font-size:1.7rem}.oni-type>span{font-size:3.55rem}}
 
 .project-video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:1px solid var(--line);background:#0a0c0f}.project-video .actions{margin-top:1rem}
+
+/* Accessible image viewer: preserve plain image links if JS is unavailable. */
+.project-gallery-grid a[aria-haspopup="dialog"]{cursor:zoom-in}
+.gallery-viewer{padding:0;border:1px solid var(--line);border-radius:.5rem;background:var(--panel);color:var(--text);width:min(1200px,calc(100% - 2rem));max-width:none;max-height:calc(100% - 2rem);overflow:auto}
+.gallery-viewer::backdrop{background:rgba(5,7,10,.88)}
+.gallery-viewer-panel{display:grid;grid-template-columns:1fr;gap:.8rem;padding:1rem}
+.gallery-viewer-bar,.gallery-viewer-controls{display:flex;align-items:center;gap:.6rem;justify-content:space-between}
+.gallery-viewer-bar{border-bottom:1px solid var(--line);padding-bottom:.6rem}
+.gallery-viewer button{font:inherit;background:var(--panel);color:inherit;border:1px solid var(--line);min-height:44px;min-width:44px;padding:.5rem .85rem;cursor:pointer}
+.gallery-viewer button:hover{border-color:var(--accent)}
+.gallery-viewer button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.gallery-viewer button[hidden]{display:none}
+.gallery-viewer-picture{margin:0;text-align:center;min-width:0}
+.gallery-viewer-picture img{display:block;width:auto;max-width:100%;height:auto;max-height:min(67vh,800px);max-height:min(67dvh,800px);margin:auto;object-fit:contain;touch-action:pan-y pinch-zoom}
+.gallery-viewer-caption{color:var(--muted);padding:.8rem .25rem 0;overflow-wrap:anywhere}
+.gallery-viewer-counter{color:var(--muted);font:500 .9rem var(--mono);white-space:nowrap;margin-inline:auto}
+@media(max-width:720px){.gallery-viewer{width:calc(100% - 1rem);max-height:calc(100% - 1rem)}.gallery-viewer-panel{padding:.65rem;gap:.6rem}.gallery-viewer-picture img{max-height:60dvh}.gallery-viewer button{padding:.45rem .65rem}}
+@media(prefers-reduced-motion:reduce){.project-gallery-grid img{transition:none}}
+
+.project-technical-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}.project-technical-grid li{border-left:3px solid var(--accent);background:var(--panel);padding:1.15rem 1.4rem;line-height:1.65;color:var(--muted);overflow-wrap:anywhere}@media(max-width:720px){.project-technical-grid{grid-template-columns:1fr}}
+
+.project-technical-grid li:last-child:nth-child(odd){grid-column:1/-1}
+
+.gallery-viewer:not([open]){display:none}
