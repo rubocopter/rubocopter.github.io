@@ -556,25 +556,24 @@
     "group": "translations-wip",
     "series": "science-adventure",
     "seriesOrder": 5,
-    "private": true,
     "title": "ROBOTICS;NOTES DaSH",
     "tech": "Steam · Windows",
-    "es": "Traducción al castellano en desarrollo. Se han revisado el guion y recursos gráficos; falta comprobarlos dentro del juego.",
-    "en": "Spanish localization in development. Script and graphics work has been reviewed offline; in-game checks are pending.",
+    "es": "Traducción al castellano para Steam, con una versión de prueba comprobada parcialmente en el juego.",
+    "en": "Spanish localization for Steam, with a test version partially checked in-game.",
     "detail": {
       "es": {
         "features": [
           "Traducción al castellano del guion y la interfaz.",
           "Adaptación de rótulos, gráficos y textos de vídeo."
         ],
-        "requirements": "En desarrollo para la edición de Steam en Windows.",
+        "requirements": "ROBOTICS;NOTES DaSH para Steam en Windows y el parche 1.1.0 de Committee of Zero.",
         "steps": [],
-        "note": "Se han realizado comprobaciones de guion y recursos sin ejecutar el juego. Quedan textos y gráficos por revisar y falta confirmar la carga en juego. Sin descarga pública.",
+        "note": "El instalador de prueba y algunas pantallas se han comprobado. Quedan recursos y textos por revisar en contexto. La descarga pública está en preparación.",
         "technical": [
           "Traducción de guion e interfaz al castellano, con revisión editorial por escenas y comprobación de correspondencia entre textos y recursos nativos.",
           "Reconstrucción de rótulos en texturas del escenario: se adaptan carteles, embalajes y variantes de iluminación conservando logotipos, transparencia y regiones gráficas no modificadas.",
           "Revisión de los fotogramas de vídeo y adaptación de texto visible, sin inventar inscripciones ilegibles ni adjudicar contexto sin evidencia.",
-          "Herramientas para validar recursos, comparar huellas de archivos y probar instalación, reinstalación y restauración en copias aisladas. Aún no hay candidato final ni validación en juego."
+          "El instalador verifica los archivos y conserva copias para restaurar la instalación. Su instalación y recuperación se han probado en copias aisladas."
         ]
       },
       "en": {
@@ -582,14 +581,14 @@
           "Spanish script and interface localization.",
           "Localized signs, graphics, and on-screen video text."
         ],
-        "requirements": "In development for the Windows Steam edition.",
+        "requirements": "ROBOTICS;NOTES DaSH for Steam on Windows and Committee of Zero patch 1.1.0.",
         "steps": [],
-        "note": "Script and asset checks were performed offline. Some text and graphics still need review and in-game validation is pending. No public download.",
+        "note": "The test installer and some screens have been checked. Some graphics and text still need contextual review. A public download is being prepared.",
         "technical": [
           "Spanish script and interface localization with scene-based editorial review and checks against native resources.",
           "Reconstructed scene graphics, including signs, packaging and lighting variants while preserving logos, transparency and untouched regions.",
           "Video-frame review and adaptation of legible on-screen text; ambiguous entries stay unresolved until supported by evidence.",
-          "Resource checks, file hashes and isolated installation/restoration tests; no final candidate or in-game validation yet."
+          "The installer checks files and preserves backups for restoration. Installation and recovery were tested in isolated copies."
         ]
       }
     },
