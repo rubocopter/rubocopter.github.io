@@ -889,49 +889,65 @@
     "coverSource": "https://cdn2.steamgriddb.com/thumb/3b8bd20e50aea15ded3bf5f1d36e3565.jpg"
   },
   {
-    "repo": "phoenix-wright-ace-attorney-trilogy-es",
-    "group": "translations-wip",
+    "repo": "ace-attorney-trilogy-es",
+    "group": "translations",
     "series": "ace-attorney",
-    "private": true,
     "title": "Phoenix Wright: Ace Attorney Trilogy",
-    "tech": "JA → ES",
-    "es": "Retraducción del japonés al castellano. El texto de los tres juegos ya está integrado en una versión de pruebas; queda revisar cómo se presenta en juego.",
-    "en": "Japanese-to-Spanish retranslation. Text for all three games is integrated into a test build; in-game checks are pending.",
+    "tech": "Steam · Windows x64 · JA → ES",
+    "es": "Retraducción del japonés al castellano de España de los tres juegos, con nombres y referencias del original, ajustes de presentación e instalador gráfico. Primera versión pública v1.0.0.",
+    "en": "Japanese-to-Spanish (Spain) retranslation of all three games, preserving original names and references, with improved presentation and a graphical installer. First public release v1.0.0.",
     "detail": {
       "es": {
         "features": [
-          "Traducción directa del japonés al castellano.",
-          "Fidelidad al sentido, tono y matices del texto original."
+          "Retraducción al castellano de España a partir del japonés, conservando nombres, contexto cultural y pistas narrativas.",
+          "Diálogos ajustados a las métricas de fuente y gráficos de interfaz, expedientes y rótulos adaptados.",
+          "Instalador gráfico autocontenido, con detección de Steam, verificación de archivos, reparación y restauración."
         ],
-        "requirements": "Ediciones compatibles por confirmar.",
-        "steps": [],
-        "note": "La versión de pruebas incluye ajustes de saltos de línea y de la barra de opciones de diálogo. Queda revisar en juego los cortes de texto y los gráficos. Sin descarga pública.",
+        "requirements": "Phoenix Wright: Ace Attorney Trilogy para Steam en Windows x64 (AppID 787480, BuildID 20282248). Cierra el juego antes de instalar. No se ha verificado la compatibilidad con otras ediciones.",
+        "steps": [
+          "Descarga y extrae el ZIP de la v1.0.0. Comprueba su SHA-256 con SHA256SUMS.txt de la release.",
+          "Ejecuta AceAttorneyTrilogyES-Setup.exe con el juego cerrado. Confirma la instalación de Steam detectada o selecciona manualmente la carpeta que contiene PWAAT.exe.",
+          "Instala la traducción, inicia el juego desde Steam y elige español y voces japonesas en las opciones.",
+          "Para volver a los archivos oficiales, abre el instalador y elige Restaurar originales."
+        ],
+        "note": "Primera publicación. Las pruebas técnicas de la release cubren 261 recursos reales (222 deltas), instalación, actualización, reparación, cancelación, rechazo de bases incompatibles y restauración exacta en copia aislada. El ajuste de texto y el gráfico Protesto se comprobaron en una prueba jugable del candidato. La revisión editorial y visual de los catorce episodios sigue pendiente. El instalador no lleva firma Authenticode. Informa de incidencias por GitHub Issues.",
         "technical": [
           "Retraducción directa del japonés al castellano de los tres juegos, con glosario de nombres, referencias y revisión de tono y continuidad entre escenas.",
           "Herramientas de extracción, edición y reconstrucción de los mensajes conservando identificadores, comandos del motor, opciones y avances de ventana.",
           "Compositor dinámico de diálogos y scripts para redistribuir líneas según las métricas de fuente y el ancho disponible; se corrigen palabras aisladas, espacios introducidos al unir fragmentos y desbordamientos sin alterar las pausas de guion.",
           "Reconstrucción de recursos gráficos como expedientes, carteles y elementos de interfaz, revisando legibilidad, cortes, continuidad de atlas y correspondencia con los originales japoneses.",
-          "Comprobaciones automatizadas de correspondencia de mapas, glifos, recursos y reconstrucción reproducible del compositor; integración con respaldos y recuperación. El texto de los tres juegos está integrado en una copia de prueba; revisión editorial, gráfica y validación en juego todavía pendientes."
+          "Verificación de mapas, glifos y recursos, con reconstrucción reproducible e integración reversible. Según la release, el ejecutable producido por GitHub Actions coincide byte a byte con dos compilaciones locales independientes.",
+          "Instalador gráfico para Windows que detecta Steam, valida la base exacta, aplica deltas sobre los archivos originales, registra copias de seguridad y permite reparar, actualizar o restaurar. Se ensayaron 261 recursos y la recuperación exacta sin alterar la instalación real."
         ]
       },
       "en": {
         "features": [
-          "Direct translation from Japanese into Spanish.",
-          "Faithfulness to the meaning, tone and nuances of the original text."
+          "Spanish (Spain) retranslation from Japanese, preserving original names, cultural references and story clues.",
+          "Dialogue layout based on font metrics, plus localized interface graphics, evidence and signs.",
+          "Self-contained graphical installer with Steam detection, file verification, repair and restoration."
         ],
-        "requirements": "Compatible editions to be confirmed.",
-        "steps": [],
-        "note": "The test build includes dialogue layout adjustments. In-game text and graphics checks are pending. No public download.",
+        "requirements": "Phoenix Wright: Ace Attorney Trilogy for Steam on Windows x64 (AppID 787480, BuildID 20282248). Close the game before installing. Other editions have not been verified.",
+        "steps": [
+          "Download and extract the v1.0.0 ZIP. Verify the SHA-256 using the release’s SHA256SUMS.txt.",
+          "Run AceAttorneyTrilogyES-Setup.exe with the game closed. Confirm the detected Steam installation or select the folder containing PWAAT.exe manually.",
+          "Install the translation, open the game through Steam, and choose Spanish and Japanese voices in the settings.",
+          "To return to official files, open the installer and select Restaurar originales (Restore originals)."
+        ],
+        "note": "First public release. The release reports isolated-copy tests on 261 real resources (222 deltas), covering installation, updates, repair, cancellation, incompatible-base rejection and exact restoration. Text fitting and the Protesto graphic were checked in a gameplay spot test of the candidate. A full editorial and visual review of all fourteen episodes remains pending. The installer is not Authenticode-signed. Report issues on GitHub.",
         "technical": [
           "Japanese-to-Spanish retranslation of all three games, with names, terminology and dialogue continuity reviewed against the original.",
           "Script tools extract and rebuild messages while preserving identifiers, engine commands, choices and page advances.",
           "Dynamic dialogue composition and line-fitting tools account for font metrics and available width, addressing isolated words, excess spaces and overflow without changing script pauses.",
           "Rebuilt evidence, signs and UI graphics, checked for legibility, atlas continuity and correspondence with the Japanese originals.",
-          "Automated checks for maps, glyphs, resources and reproducible dialogue composition, with integration backups and recovery. All three scripts are integrated into a test build; editorial, visual and in-game validation remain open."
+          "Checks for maps, glyphs and resources, reproducible dialogue composition and reversible integration. The release reports that the GitHub Actions executable matches two independent local builds byte for byte.",
+          "Windows graphical installer detects Steam, validates the exact base, applies deltas to original files and keeps recovery backups. Repair, update and exact restoration were tested on 261 resources in isolation."
         ]
-      }
+      },
+      "asset": "Ace-Attorney-Trilogy-ES-v1.0.0-win-x64.zip"
     },
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/capsule_616x353.jpg?t=1768866317",
-    "coverSource": "https://store.steampowered.com/app/787480/"
+    "coverSource": "https://store.steampowered.com/app/787480/",
+    "slug": "phoenix-wright-ace-attorney-trilogy-es",
+    "version": "v1.0.0"
   }
 ]
