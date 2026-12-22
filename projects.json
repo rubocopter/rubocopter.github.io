@@ -553,22 +553,27 @@
   },
   {
     "repo": "robotics-notes-dash-es",
-    "group": "translations-wip",
+    "group": "translations",
     "series": "science-adventure",
     "seriesOrder": 5,
     "title": "ROBOTICS;NOTES DaSH",
-    "tech": "Steam · Windows",
-    "es": "Traducción al castellano para Steam, con una versión de prueba comprobada parcialmente en el juego.",
-    "en": "Spanish localization for Steam, with a test version partially checked in-game.",
+    "tech": "Steam · CoZ 1.1.0",
+    "es": "Traducción al castellano de ROBOTICS;NOTES DaSH para Steam, con instalador diferencial.",
+    "en": "Spanish localization of ROBOTICS;NOTES DaSH for Steam, with a differential installer.",
     "detail": {
       "es": {
         "features": [
-          "Traducción al castellano del guion y la interfaz.",
-          "Adaptación de rótulos, gráficos y textos de vídeo."
+          "Guion, interfaz, subtítulos y recursos gráficos localizados al castellano.",
+          "Instalador que comprueba archivos, reconstruye la traducción desde la instalación local y conserva una copia para restaurar.",
+          "Código fuente y paquete de diferencias disponibles para reconstruir el instalador."
         ],
         "requirements": "ROBOTICS;NOTES DaSH para Steam en Windows y el parche 1.1.0 de Committee of Zero.",
-        "steps": [],
-        "note": "El instalador de prueba y algunas pantallas se han comprobado. Quedan recursos y textos por revisar en contexto. La descarga pública está en preparación.",
+        "steps": [
+          "Instala el parche 1.1.0 de Committee of Zero y cierra el juego.",
+          "Descarga y extrae el ZIP de la versión beta fuera de la carpeta del juego.",
+          "Abre DaSH-ES-Setup.exe, comprueba la carpeta del juego y pulsa Instalar traducción. Conserva la copia de seguridad indicada."
+        ],
+        "note": "Versión beta. Se han probado menús, guardado y carga, el vídeo inicial y una muestra de diálogo. Quedan gráficos y textos pendientes de revisión en contexto. La reconstrucción puede tardar varios minutos.",
         "technical": [
           "Traducción de guion e interfaz al castellano, con revisión editorial por escenas y comprobación de correspondencia entre textos y recursos nativos.",
           "Reconstrucción de rótulos en texturas del escenario: se adaptan carteles, embalajes y variantes de iluminación conservando logotipos, transparencia y regiones gráficas no modificadas.",
@@ -578,22 +583,30 @@
       },
       "en": {
         "features": [
-          "Spanish script and interface localization.",
-          "Localized signs, graphics, and on-screen video text."
+          "Spanish localization of the script, interface, subtitles and graphics.",
+          "Installer that verifies files, reconstructs the translation from the local installation and preserves a restoration backup.",
+          "Source code and differential package available for rebuilding the installer."
         ],
         "requirements": "ROBOTICS;NOTES DaSH for Steam on Windows and Committee of Zero patch 1.1.0.",
-        "steps": [],
-        "note": "The test installer and some screens have been checked. Some graphics and text still need contextual review. A public download is being prepared.",
+        "steps": [
+          "Install Committee of Zero patch 1.1.0 and close the game.",
+          "Download and extract the beta ZIP outside the game folder.",
+          "Run DaSH-ES-Setup.exe, check the game folder and choose Install translation. Keep the indicated backup."
+        ],
+        "note": "Beta release. Menus, saving and loading, the opening video and a sample of dialogue have been tested. Some graphics and text still need contextual review. Reconstruction may take several minutes.",
         "technical": [
           "Spanish script and interface localization with scene-based editorial review and checks against native resources.",
           "Reconstructed scene graphics, including signs, packaging and lighting variants while preserving logos, transparency and untouched regions.",
           "Video-frame review and adaptation of legible on-screen text; ambiguous entries stay unresolved until supported by evidence.",
           "The installer checks files and preserves backups for restoration. Installation and recovery were tested in isolated copies."
         ]
-      }
+      },
+      "asset": "DaSH-ES-v0.1.0-beta.1.zip"
     },
     "officialCover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1111390/capsule_616x353.jpg?t=1715703441",
-    "coverSource": "https://store.steampowered.com/app/1111390/"
+    "coverSource": "https://store.steampowered.com/app/1111390/",
+    "version": "v0.1.0-beta.1",
+    "beta": true
   },
   {
     "repo": "LTR-Bridge",
