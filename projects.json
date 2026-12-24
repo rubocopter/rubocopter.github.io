@@ -462,7 +462,7 @@
           "Descarga el instalador CLI de la versión v1.2.0 y comprueba su SHA-256 con el archivo SHA256SUMS.txt de la release.",
           "Sigue los comandos de las notas de la versión en PowerShell. Indica como destino la carpeta languagebarrier y crea un respaldo nuevo fuera de ella."
         ],
-        "note": "La instalación y la restauración se verificaron en una copia aislada de CoZ. Esta versión no se ha probado dentro del juego durante la revisión. Para la v1.2.0, usa la descarga de GitHub.",
+        "note": "La instalación y la restauración se verificaron en una copia aislada de CoZ. Esta versión no se ha probado dentro del juego durante la revisión. Para la v1.2.0, utiliza la descarga de GitHub. Se ha recibido un informe de incompatibilidad del caché de fuentes (fonts/fontData.bin) incluso con CoZ 1.1.3. Si aparece ese error, conserva los archivos originales y comunica el error exacto por GitHub Issues; no borres el archivo manualmente.",
         "technical": [
           "Localización narrativa al castellano sobre Committee of Zero, con revisión editorial de terminología, voces de personajes y coherencia de las rutas.",
           "Herramientas de procesamiento y comprobación de guiones: correspondencia de identificadores, controles de texto, caracteres y reconstrucción del formato del juego.",
@@ -482,7 +482,7 @@
           "Download the v1.2.0 CLI installer and verify its SHA-256 using the release's SHA256SUMS.txt file.",
           "Follow the PowerShell commands in the release notes. Target the languagebarrier folder and create a new backup outside that folder."
         ],
-        "note": "Installation and restoration were verified on an isolated CoZ copy. This version was not tested in-game during the review. Use the GitHub download for v1.2.0.",
+        "note": "Installation and restoration were verified on an isolated CoZ copy. This version was not tested in-game during the review. Use the GitHub download for v1.2.0. A font cache incompatibility (fonts/fontData.bin) has been reported even with CoZ 1.1.3. If you see that error, preserve the original files and report the exact error on GitHub Issues; do not delete the file manually.",
         "technical": [
           "Spanish narrative localization built on Committee of Zero with editorial review of terminology, character voices and route consistency.",
           "Script processing and checks for identifiers, text control codes, character coverage and reconstruction.",
@@ -570,10 +570,11 @@
         "requirements": "ROBOTICS;NOTES DaSH para Steam en Windows y el parche 1.1.0 de Committee of Zero.",
         "steps": [
           "Instala el parche 1.1.0 de Committee of Zero y cierra el juego.",
+          "Si el instalador no detecta el juego, inicia DaSH una vez con el parche de Committee of Zero, ciérralo y vuelve a abrir el instalador. También puedes seleccionar la carpeta manualmente.",
           "Descarga y extrae el ZIP de la versión beta fuera de la carpeta del juego.",
           "Abre DaSH-ES-Setup.exe, comprueba la carpeta del juego y pulsa Instalar traducción. Conserva la copia de seguridad indicada."
         ],
-        "note": "Versión beta. Se han probado menús, guardado y carga, el vídeo inicial y una muestra de diálogo. Quedan gráficos y textos pendientes de revisión en contexto. La reconstrucción puede tardar varios minutos.",
+        "note": "Versión beta. Se han probado menús, guardado y carga, el vídeo inicial y una muestra de diálogo. Quedan recursos gráficos y textos pendientes de revisión en contexto; no se ha validado una partida completa. La reconstrucción puede tardar varios minutos.",
         "technical": [
           "Traducción de guion e interfaz al castellano, con revisión editorial por escenas y comprobación de correspondencia entre textos y recursos nativos.",
           "Reconstrucción de rótulos en texturas del escenario: se adaptan carteles, embalajes y variantes de iluminación conservando logotipos, transparencia y regiones gráficas no modificadas.",
@@ -590,10 +591,11 @@
         "requirements": "ROBOTICS;NOTES DaSH for Steam on Windows and Committee of Zero patch 1.1.0.",
         "steps": [
           "Install Committee of Zero patch 1.1.0 and close the game.",
+          "If the installer does not detect the game, launch DaSH once with the Committee of Zero patch, close it and reopen the installer. You can also select the folder manually.",
           "Download and extract the beta ZIP outside the game folder.",
           "Run DaSH-ES-Setup.exe, check the game folder and choose Install translation. Keep the indicated backup."
         ],
-        "note": "Beta release. Menus, saving and loading, the opening video and a sample of dialogue have been tested. Some graphics and text still need contextual review. Reconstruction may take several minutes.",
+        "note": "Beta release. Menus, saving and loading, the opening video and a sample of dialogue have been tested. Some graphics and text still need contextual review; a full playthrough has not been validated. Reconstruction may take several minutes.",
         "technical": [
           "Spanish script and interface localization with scene-based editorial review and checks against native resources.",
           "Reconstructed scene graphics, including signs, packaging and lighting variants while preserving logos, transparency and untouched regions.",
@@ -655,35 +657,37 @@
     "repo": "C4-621-VR",
     "title": "C4-621 VR",
     "tech": "D3D12 · OpenXR",
-    "es": "Prototipo experimental de realidad virtual para Armored Core VI: Fires of Rubicon.",
-    "en": "Experimental virtual reality prototype for Armored Core VI: Fires of Rubicon.",
+    "es": "Prototipo experimental de Armored Core VI para PCVR, con dos vistas en directo y seguimiento de cabeza probados en PS VR2.",
+    "en": "Experimental Armored Core VI PCVR prototype, with two live views and head tracking tested on PS VR2.",
     "detail": {
       "es": {
         "features": [
           "Captura de la escena en tiempo real y reconstrucción estereoscópica experimental.",
-          "Presentación mediante OpenXR y seguimiento rotacional de la cabeza (3DoF)."
+          "Presentación de dos vistas en directo mediante OpenXR y seguimiento de rotación y posición de la cabeza en pruebas con PS VR2."
         ],
         "requirements": "Investigación para PCVR en Windows.",
         "steps": [],
-        "note": "Las pruebas acotadas con visor han mostrado estéreo y seguimiento de cabeza. Queda por resolver la calidad visual y validar una experiencia completa. Sin descarga pública.",
+        "note": "Prototipo de investigación, no un mod listo para jugar. Las pruebas físicas en PS VR2 han confirmado la entrega de dos vistas en directo y el seguimiento de cabeza. Quedan por resolver la coherencia visual entre ojos, la fluidez y la latencia antes de validar una sesión de juego cómoda. Sin descarga pública.",
         "technical": [
-          "Investigación en curso de captura de la escena y reconstrucción estereoscópica experimental para un juego de PC.",
-          "Pruebas de presentación mediante OpenXR y seguimiento rotacional de la cabeza (3DoF).",
-          "La producción de dos imágenes coherentes con profundidad y el funcionamiento en visor siguen siendo objetivos de investigación."
+          "Investigación de captura de la escena, reconstrucción estereoscópica y presentación OpenXR con seguimiento de cabeza.",
+          "Pruebas físicas en PS VR2 con dos vistas en directo; medición por separado de pares nuevos, fotogramas repetidos y antigüedad de la pose.",
+          "Comparación de correspondencia geométrica, oclusiones y color entre ojos; hay efectos visuales que siguen apareciendo de forma distinta en cada vista.",
+          "El siguiente objetivo es estabilizar la coherencia binocular y la fluidez en tercera persona antes de añadir más funciones. Las pruebas automatizadas no sustituyen la validación en visor."
         ]
       },
       "en": {
         "features": [
           "Live scene capture and experimental stereo reconstruction.",
-          "OpenXR presentation and rotational head tracking (3DoF)."
+          "Presentation of two live views through OpenXR, with rotational and positional head tracking in PS VR2 trials."
         ],
         "requirements": "Windows PCVR research.",
         "steps": [],
-        "note": "Limited headset trials have demonstrated stereo and head tracking. Visual quality and a complete experience remain to be validated. No public download.",
+        "note": "Research prototype, not a playable release. Physical PS VR2 trials confirmed delivery of two live views and head tracking. Inter-eye visual consistency, frame pacing and latency still need work before comfortable gameplay can be validated. No public download.",
         "technical": [
-          "Ongoing research into scene capture and experimental stereoscopic reconstruction for a PC game.",
-          "OpenXR presentation experiments and rotational head tracking (3DoF).",
-          "Consistent depth-correct eye images and headset operation remain research goals."
+          "Research into scene capture, stereo reconstruction and OpenXR presentation with head tracking.",
+          "Physical PS VR2 trials with two live views; separate measurement of new frame pairs, repeated frames and pose age.",
+          "Comparison of geometric correspondence, occlusion and color between eyes; some visual effects still differ from one eye to the other.",
+          "The next objective is third-person binocular consistency and frame pacing before additional features. Automated checks do not replace headset validation."
         ]
       }
     },
@@ -919,7 +923,7 @@
         "steps": [
           "Descarga y extrae el ZIP de la v1.0.0. Comprueba su SHA-256 con SHA256SUMS.txt de la release.",
           "Ejecuta AceAttorneyTrilogyES-Setup.exe con el juego cerrado. Confirma la instalación de Steam detectada o selecciona manualmente la carpeta que contiene PWAAT.exe.",
-          "Instala la traducción, inicia el juego desde Steam y elige español y voces japonesas en las opciones.",
+          "Instala la traducción, inicia el juego desde Steam y elige español y voces japonesas en las opciones. El parche sustituye el español latinoamericano por español de España; no añade una opción de idioma independiente.",
           "Para volver a los archivos oficiales, abre el instalador y elige Restaurar originales."
         ],
         "note": "Primera publicación. Las pruebas técnicas de la release cubren 261 recursos reales (222 deltas), instalación, actualización, reparación, cancelación, rechazo de bases incompatibles y restauración exacta en copia aislada. El ajuste de texto y el gráfico Protesto se comprobaron en una prueba jugable del candidato. La revisión editorial y visual de los catorce episodios sigue pendiente. El instalador no lleva firma Authenticode. Informa de incidencias por GitHub Issues.",
@@ -942,7 +946,7 @@
         "steps": [
           "Download and extract the v1.0.0 ZIP. Verify the SHA-256 using the release’s SHA256SUMS.txt.",
           "Run AceAttorneyTrilogyES-Setup.exe with the game closed. Confirm the detected Steam installation or select the folder containing PWAAT.exe manually.",
-          "Install the translation, open the game through Steam, and choose Spanish and Japanese voices in the settings.",
+          "Install the translation, open the game through Steam, and choose Spanish and Japanese voices in the settings. The patch replaces the Latin American Spanish language slot with Spanish (Spain); it does not add a separate language option.",
           "To return to official files, open the installer and select Restaurar originales (Restore originals)."
         ],
         "note": "First public release. The release reports isolated-copy tests on 261 real resources (222 deltas), covering installation, updates, repair, cancellation, incompatible-base rejection and exact restoration. Text fitting and the Protesto graphic were checked in a gameplay spot test of the candidate. A full editorial and visual review of all fourteen episodes remains pending. The installer is not Authenticode-signed. Report issues on GitHub.",
